@@ -1,0 +1,12 @@
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/impl/Activator.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/IOHelper.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/SeventhaxisInstallationNodeContribution.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/SeventhaxisInstallationNodeService.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/SeventhaxisInstallationNodeView.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/Style.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/UdpCom.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/V3Style.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/installation/V5Style.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/program/SeventhaxisProgramNodeContribution.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/program/SeventhaxisProgramNodeService.java
+/home/ur/workspace/com.wsi.seventhaxis/src/main/java/com/wsi/seventhaxis/program/SeventhaxisProgramNodeView.java
